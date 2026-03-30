@@ -1,0 +1,10 @@
+# Never commit cookies — contains your YouTube session
+cookies.txt
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+downloads/*
+!downloads/.gitkeep
+.env
